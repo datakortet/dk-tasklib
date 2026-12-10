@@ -1,13 +1,13 @@
-coverage==7.15.4
+coverage==7.17.4
 invoke==3.0.3
-pytest==9.1.1
+pytest==9.2.0
 pytest-cov==7.1.0
 pytest-xdist==3.8.0
-PyYAML==6.0.3
-setuptools==84.0.0
-Sphinx==9.1.0
+PyYAML==6.0.4
+setuptools==84.2.1
+Sphinx==9.2.0
 twine==7.0.0
-watchdog==6.0.0
+watchdog==7.1.1
 
 
 -e ../yamldirs
