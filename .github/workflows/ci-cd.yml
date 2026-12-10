@@ -64,8 +64,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - python-version: '3.13'
-            sphinx: '9.1.0'
+          - python-version: '3.14'
+            sphinx: '9.2.0'
     defaults:
       run:
         working-directory: dk-tasklib
